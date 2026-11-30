@@ -28,6 +28,6 @@ Prestations volontairement exclues : reproduction de clés et clés de voiture.
 - **Mentions légales** (`mentions-legales/index.html`) : restent `[À COMPLÉTER]` : TVA intracommunautaire, assureur, médiateur.
 - **Suivi Google** : Google Tag Manager `GTM-53CVPFZZ` (le même que le site plomberie), chargé après accord cookies dans `assets/app.js`.
   Événements envoyés : `clic_appel` (clic sur un numéro) et `envoi_formulaire` (page `/merci/`).
-- **Formulaires** : envoyés via FormSubmit vers sos.renov10@gmail.com (objet « serrurerie »).
+- **Formulaires** : Netlify Forms (`demande` et `devis-service`), page de confirmation /merci/. Demandes visibles dans Netlify > Forms ; notification e-mail à régler dans Netlify > Forms > Form notifications.
 - **Téléphone** : 07 54 86 49 39.
 - **Nom commercial** : « Maison Ferrand Serrurier » doit être déclaré comme nom commercial de SOS RENOV (guichet unique INPI).
